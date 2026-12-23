@@ -1,0 +1,17 @@
+# Secrets - NEVER commit these
+config.h
+**/config.h
+.env
+secrets.*
+serviceAccountKey.json
+
+# Arduino / build
+build/
+*.bin
+*.elf
+
+# OS / editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
